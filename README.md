@@ -1,4 +1,14 @@
 # Agent Development Kit (ADK) for TypeScript
+ভাই, TypeScript-এ তো হীরার খনি!
+
+123 repositories!
+
+এইখান থেকে তোমার TRTT-এর জন্য 3টা মাস্ট!
+
+🥇 ১. adk-js - ⭐ 1.5k stars!
+"An open-source, code-first TypeScript toolkit for building, evaluating, and deploying"
+ভাই, এইটা তো ADK-এর TypeScript ভার্সন!
+তুমি Python-এ ADK শিখতেছো, এইটা দিয়া Web-এ Agent বানাইবা!
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![NPM Version](https://img.shields.io/npm/v/@google/adk)](https://www.npmjs.com/package/@google/adk)
